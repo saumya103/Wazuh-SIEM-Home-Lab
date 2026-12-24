@@ -8,7 +8,8 @@ flowchart LR
 ```
 
 ## Environment
-Wazuh [version], Ubuntu [version], Windows [version]
+Wazuh [agents 5.0.0], Ubuntu [24.04.4], Windows [11]
 
-##Dashboard
-(screenshots/dashboard.png)
+## Dashboard
+
+![Wazuh dashboard](screenshots/dashboard.png)
