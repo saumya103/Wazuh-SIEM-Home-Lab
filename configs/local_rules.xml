@@ -1,0 +1,7 @@
+<group name="local,syscheck,">
+  <rule id="100100" level="10">
+    <if_sid>550</if_sid>
+    <field name="file">fim-test</field>
+    <description>File modified in monitored test folder</description>
+  </rule>
+</group>
