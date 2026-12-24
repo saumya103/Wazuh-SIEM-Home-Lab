@@ -10,7 +10,5 @@ flowchart LR
 ## Environment
 Wazuh [version], Ubuntu [version], Windows [version]
 
-## Results
-| Scenario | Rule ID | Outcome |
-|---|---|---|
-| File tampering | [ID] | [Detected / Missed] |
+##Dashboard
+(screenshots/dashboard.png)
